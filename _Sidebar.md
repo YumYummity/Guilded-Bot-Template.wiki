@@ -2,6 +2,6 @@
 ### [[Setup]]
 ### [[Cogs]]
 ### [[Logging]]
-### Examples (soon)
+### [[Examples]]
 **Commands**
 - User Info
