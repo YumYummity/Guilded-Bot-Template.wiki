@@ -1,0 +1,2 @@
+# Guilded Bot Template
+[[Setup]]
