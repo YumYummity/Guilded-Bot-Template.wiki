@@ -1,4 +1,4 @@
-[Overview](https://github.com/YumYummity/Guilded-Bot-Template/blob/main/README.md) / **Setup** / [Cogs](https://github.com/YumYummity/Guilded-Bot-Template/blob/main/COGS/COGS.md) / [Logging](https://github.com/YumYummity/Guilded-Bot-Template/blob/main/logs/LOGGING.md) / [Examples](https://github.com/YumYummity/Guilded-Bot-Template/blob/main/EXAMPLES/EXAMPLES.md)
+[Overview](https://github.com/YumYummity/Guilded-Bot-Template/blob/main/README.md) / **Setup** / [Cogs](https://github.com/YumYummity/Guilded-Bot-Template/wiki/Cogs) / [Logging](https://github.com/YumYummity/Guilded-Bot-Template/blob/main/logs/LOGGING.md) / [Examples](https://github.com/YumYummity/Guilded-Bot-Template/blob/main/EXAMPLES/EXAMPLES.md)
 
 # Setup
 ## Getting Files
