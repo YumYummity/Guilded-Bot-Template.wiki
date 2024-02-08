@@ -1,5 +1,7 @@
-# Guilded Bot Template
-## [[Setup]]
-## [[Cogs]]
-## [[Logging]]
-## Examples (soon)
+# Navigation
+### [[Setup]]
+### [[Cogs]]
+### [[Logging]]
+### Examples (soon)
+**Commands**
+- User Info
